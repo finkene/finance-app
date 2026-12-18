@@ -1,0 +1,25 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f4f4; color: #161616; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.muted { color: #6f6f6f; font-size: 0.875rem; }
+.tabs { display: flex; gap: 8px; margin: 16px 0; }
+.tab { padding: 8px 16px; border: 1px solid #c6c6c6; background: #fff; cursor: pointer; }
+.tab.active { background: #0f62fe; color: #fff; border-color: #0f62fe; }
+.card { background: #fff; padding: 16px; margin-bottom: 16px; border: 1px solid #e0e0e0; }
+.card h2, .card h3 { margin: 0 0 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.grid .card { margin-bottom: 0; }
+.price { font-size: 1.25rem; font-weight: 600; margin: 4px 0; }
+.up { color: #198038; }
+.down { color: #da1e28; }
+.card .card { background: #f4f4f4; }
+.card.highlight { border: 2px solid #0f62fe; }
+.stats { margin-bottom: 16px; }
+.stat p { margin: 4px 0; }
+.stat-value { font-size: 1.5rem; font-weight: 600; }
+.stat-value.up, .stat-value.down { font-weight: 700; }
+.flat { color: #161616; }
+.table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.table th, .table td { text-align: left; padding: 8px; border-bottom: 1px solid #e0e0e0; font-weight: normal; }
+.table thead th { font-weight: 600; color: #525252; }
+.table tbody th { font-weight: 600; }
+.highlight-row { background: #edf5ff; }

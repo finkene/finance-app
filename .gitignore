@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment and machine-specific tool config
+.env
+.env.local
+.bob/mcp.json
+
+# Logs and OS files
+*.log
+.DS_Store
