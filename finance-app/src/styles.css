@@ -23,3 +23,8 @@ main { max-width: 1100px; margin: 0 auto; padding: 24px; }
 .table thead th { font-weight: 600; color: #525252; }
 .table tbody th { font-weight: 600; }
 .highlight-row { background: #edf5ff; }
+.symbol-form label { display: block; font-weight: 600; margin-bottom: 8px; }
+.symbol-form-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.symbol-form-row input { flex: 1 1 200px; padding: 8px; border: 1px solid #8d8d8d; font: inherit; }
+.symbol-form-row input[aria-invalid='true'] { border-color: #da1e28; }
+.symbol-form p { margin: 8px 0 0; }

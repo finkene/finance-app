@@ -1,10 +1,10 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { MarketDataError, type MarketDataErrorKind } from '../src/domain/errors';
+import { normalizeSymbol } from '../src/domain/symbol';
 import type { MarketDataClient } from '../src/services/marketDataClient';
 import type { TimeWindow } from '../src/types/market';
 import { YAHOO_WINDOWS } from './yahoo/windows';
 
-const SYMBOL_PATTERN = /^[A-Z0-9][A-Z0-9.\-=^]{0,14}$/;
 const MAX_SYMBOLS = 10;
 
 const STATUS_BY_KIND: Record<MarketDataErrorKind, number> = {
@@ -23,10 +23,7 @@ function badRequest(res: ServerResponse, message: string): void {
   send(res, 400, { error: { kind: 'badRequest', message } });
 }
 
-function parseSymbol(value: string | null): string | null {
-  const symbol = value?.trim().toUpperCase() ?? '';
-  return SYMBOL_PATTERN.test(symbol) ? symbol : null;
-}
+const parseSymbol = normalizeSymbol;
 
 /**
  * HTTP API consumed by HttpMarketDataClient:
